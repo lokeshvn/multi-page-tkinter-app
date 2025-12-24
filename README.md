@@ -1,57 +1,38 @@
-\# 🌐 Multi-Page Tkinter App
-
+# 🌐 Multi-Page Tkinter App
 
 ## 📥 Download EXE
 **[MultiPageApp.exe](dist/MultiPageApp.exe)** - 40MB, no Python needed!
 
 **Login:** `admin` / `admin123`
 
+**Login → Dashboard → Settings** using OOP Frame classes!
 
+## 🚀 Demo
 
-
-\*\*Login → Dashboard → Settings\*\* using OOP Frame classes!
-
-
-
-\## 🚀 Demo
-
-
-
-\*\*Login:\*\* `admin` / `admin123`
-
-
+**Login:** `admin` / `admin123`
 
 Login Screen → Dashboard → Settings → Back
 
+## ✨ Features
 
+- ✅ **3 pages** (Login, Dashboard, Settings)
 
-\## ✨ Features
+- ✅ **OOP structure** (`MultiPageApp` + `Frame` subclasses)
 
-\- ✅ \*\*3 pages\*\* (Login, Dashboard, Settings)
+- ✅ **Page switching** (`tkraise()` + controller pattern)
 
-\- ✅ \*\*OOP structure\*\* (`MultiPageApp` + `Frame` subclasses)
+- ✅ **Shared state** (current user)
 
-\- ✅ \*\*Page switching\*\* (`tkraise()` + controller pattern)
+- ✅ **Modern ttk styling**
 
-\- ✅ \*\*Shared state\*\* (current user)
+## 📱 Screenshots
 
-\- ✅ \*\*Modern ttk styling\*\*
+![Login](screenshots/login.png)
 
+![Dashboard](screenshots/dashboard.png)
 
+![Settings](screenshots/settings.png)
 
-\## 📱 Screenshots
-
-!\[Login](screenshots/login.png)
-
-!\[Dashboard](screenshots/dashboard.png)
-
-!\[Settings](screenshots/settings.png)
-
-
-
-\## 🛠️ Run it
-
-
+## 🛠️ Run it
 
 python app.py
-
