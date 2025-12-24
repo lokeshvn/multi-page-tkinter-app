@@ -41,11 +41,11 @@ Login Screen → Dashboard → Settings → Back
 
 \## 📱 Screenshots
 
-!\[Login](screenshots/login.png)
+![Login](screenshots/login.png)
 
-!\[Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dashboard.png)
 
-!\[Settings](screenshots/settings.png)
+![Settings](screenshots/settings.png)
 
 
 
