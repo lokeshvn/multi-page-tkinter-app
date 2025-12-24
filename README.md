@@ -1,6 +1,13 @@
 \# 🌐 Multi-Page Tkinter App
 
 
+## 📥 Download EXE
+**[MultiPageApp.exe](dist/MultiPageApp.exe)** - 40MB, no Python needed!
+
+**Login:** `admin` / `admin123`
+
+
+
 
 \*\*Login → Dashboard → Settings\*\* using OOP Frame classes!
 
